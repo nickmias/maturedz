@@ -1,31 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
 
     /* =========================
-       LOADER
-    ========================= */
-
-    const loader = document.getElementById("loader");
-
-    window.addEventListener("load", () => {
-
-        setTimeout(() => {
-
-            if (loader) {
-
-                loader.style.opacity = "0";
-                loader.style.visibility = "hidden";
-
-                setTimeout(() => {
-                    loader.remove();
-                }, 500);
-
-            }
-
-        }, 1200);
-
-    });
-
-    /* =========================
        SOUND SYSTEM
     ========================= */
 
