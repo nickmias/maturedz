@@ -1,316 +1,531 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="MATURE FOR FUTURE">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="MATUREDZINTHOUGHT — MATURE FOR FUTURE. Streetwear, Art, Community and Collective.">
+
     <meta name="theme-color" content="#000000">
+
     <title>MATUREDZINTHOUGHT | ARCHIVE</title>
 
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
+
 </head>
+
 <body>
 
+    <!-- BACKGROUND SOUND -->
 
-    <audio id="bg-sound" loop>
+    <audio id="bg-sound" loop preload="none">
         <source src="audio/ambient.mp3" type="audio/mpeg">
     </audio>
-    <button id="sound-toggle">SOUND: OFF</button>
+
+    <button
+        id="sound-toggle"
+        type="button"
+        aria-label="Toggle background sound">
+
+        SOUND: OFF
+
+    </button>
+
+
+    <!-- NAVIGATION -->
 
     <nav role="navigation" aria-label="Main navigation">
+
         <div class="brand-logo">
+
             <a href="#home">
-                <img src="images/logo.png" alt="MATUREDZINTHOUGHT">
+
+                <img
+                    src="images/logo.png"
+                    alt="MATUREDZINTHOUGHT">
+
             </a>
+
         </div>
+
         <ul class="nav-links">
+
             <li><a href="#home">HOME</a></li>
+
             <li><a href="#shop">SHOP</a></li>
+
             <li><a href="#about">ABOUT</a></li>
+
         </ul>
-        <div class="cart" aria-label="Shopping cart" role="button" tabindex="0">
+
+        <div
+            class="cart"
+            aria-label="Shopping cart"
+            role="button"
+            tabindex="0">
+
             CART [<span id="cart-count" aria-live="polite">0</span>]
+
         </div>
+
     </nav>
 
+
+    <!-- HERO SECTION -->
+
     <section id="home" class="hero">
+
         <div class="hero-content">
-            <h1>MATUREDZ<br>INTHOUGHT</h1>
-            <a href="#shop" class="btn-primary">ENTER DROP</a>
+
+            <h1>
+                MATUREDZ<br>
+                INTHOUGHT
+            </h1>
+
+            <a href="#shop" class="btn-primary">
+
+                ENTER DROP
+
+            </a>
+
         </div>
+
     </section>
+
+
+    <!-- RUNNING TEXT -->
 
     <div class="marquee-container">
+
         <div class="marquee">
+
             <span>MATURE FOR FUTURE. /// </span>
+
             <span>MATURE FOR FUTURE. /// </span>
+
             <span>MATURE FOR FUTURE. /// </span>
+
             <span>MATURE FOR FUTURE. /// </span>
+
         </div>
-    </div>
-
-<!-- CAMPAIGN IMAGE -->
-<section class="image-section">
-    <img src="images/Halaman horizontal New.png" alt="Maturedzinthought Campaign">
-</section>
-
-<!-- SHOP -->
-<section id="shop" class="shop">
-
-    <div class="section-header">
-        <h2>DROP 001</h2>
-    </div>
-
-    <div class="produk-grid">
-
-        <!-- PRODUCT 1 -->
-        <article class="card">
-
-            <div class="card-img-wrapper">
-                <img src="images/New art Black.jpeg" alt="Black T-Shirt">
-            </div>
-
-            <div class="card-info">
-
-                <h3>BLACK T-SHIRT</h3>
-
-                <p class="price">
-                    IDR 200.000
-                </p>
-
-                <div class="selectors">
-
-                    <select id="size1">
-                        <option value="" disabled selected>SIZE</option>
-                        <option>S</option>
-                        <option>M</option>
-                        <option>L</option>
-                        <option>XL</option>
-                    </select>
-
-                    <select id="warna1">
-                        <option value="" disabled selected>COLOR</option>
-                        <option>BLACK</option>
-                    </select>
-
-                </div>
-
-                <button
-                    class="add-to-cart-btn"
-                    data-product="BLACK T-SHIRT"
-                    data-size="size1"
-                    data-color="warna1">
-                    ADD TO CART
-                </button>
-
-            </div>
-
-        </article>
-
-        <!-- PRODUCT 2 -->
-
-        <article class="card">
-
-            <div class="card-img-wrapper">
-                <img src="images/New Art White.jpeg" alt="White T-Shirt">
-            </div>
-
-            <div class="card-info">
-
-                <h3>WHITE T-SHIRT</h3>
-
-                <p class="price">
-                    IDR 200.000
-                </p>
-
-                <div class="selectors">
-
-                    <select id="size2">
-                        <option value="" disabled selected>SIZE</option>
-                        <option>S</option>
-                        <option>M</option>
-                        <option>L</option>
-                        <option>XL</option>
-                    </select>
-
-                    <select id="warna2">
-                        <option value="" disabled selected>COLOR</option>
-                        <option>WHITE</option>
-                    </select>
-
-                </div>
-
-                <button
-                    class="add-to-cart-btn"
-                    data-product="WHITE T-SHIRT"
-                    data-size="size2"
-                    data-color="warna2">
-                    ADD TO CART
-                </button>
-
-            </div>
-
-        </article>
-
-        <!-- PRODUCT 3 -->
-
-        <article class="card">
-
-            <div class="card-img-wrapper">
-                <img src="images/New Art Black Shirt.jpeg" alt="Anger Face Jorts">
-            </div>
-
-            <div class="card-info">
-
-                <h3>BLACK SHIRT</h3>
-
-                <p class="price">
-                    IDR 300.000
-                </p>
-
-                <div class="selectors">
-
-                    <select id="size3">
-                        <option value="" disabled selected>SIZE</option>
-                        <option>S</option>
-                        <option>M</option>
-                        <option>L</option>
-                        <option>XL</option>
-                    </select>
-
-                    <select id="warna3">
-                        <option value="" disabled selected>COLOR</option>
-                        <option>BLACK</option>
-                    </select>
-
-                </div>
-
-                <button
-                    class="add-to-cart-btn"
-                    data-product="BLACK SHIRT"
-                    data-size="size3"
-                    data-color="warna3">
-                    ADD TO CART
-                </button>
-
-            </div>
-
-        </article>
-
-    <article class="card">
-
-            <div class="card-img-wrapper">
-                <img src="images/New Art White Pants.jpeg" alt="White Baggy Pants">
-            </div>
-
-            <div class="card-info">
-
-                <h3>WHITE BAGGY PANTS</h3>
-
-                <p class="price"> 
-                    IDR 350.000
-                </p>
-
-                <div class="selectors">
-
-                    <select id="size2">
-                        <option value="" disabled selected>SIZE</option>
-                        <option>30</option>
-                        <option>32</option>
-                        <option>34</option>
-                        <option>36</option>
-                    </select>
-
-                    <select id="warna2">
-                        <option value="" disabled selected>COLOR</option>
-                        <option>WHITE</option>
-                    </select>
-
-                </div>
-
-                <button
-                    class="add-to-cart-btn"
-                    data-product="WHITE BAGGY PANTS"
-                    data-size="size2"
-                    data-color="warna2">
-                    ADD TO CART
-                </button>
-
-            </div>
-
-        </article>
 
     </div>
 
 
-<article class="card">
+    <!-- CAMPAIGN IMAGE -->
 
-            <div class="card-img-wrapper">
-                <img src="images/Topi Six.jpeg" alt="Black Cap">
-            </div>
+    <section class="image-section">
 
-            <div class="card-info">
+        <img
+            src="images/Halaman horizontal New.png"
+            alt="Maturedzinthought Drop 001 Streetwear Campaign">
 
-                <h3>BLACK CAP</h3>
-
-                <p class="price"> 
-                    IDR 170.000
-                </p>
-
-                <div class="selectors">
-
-                    <select id="size2">
-                        <option value="" disabled selected>SIZE</option>
-                        <option>S</option>
-                        <option>M</option>
-                        <option>L</option>
-                        <option>XL</option>
-                    </select>
-
-                    <select id="warna2">
-                        <option value="" disabled selected>COLOR</option>
-                        <option>BLACK</option>
-                    </select>
-
-                </div>
-
-                <button
-                    class="add-to-cart-btn"
-                    data-product="BLACK CAP"
-                    data-size="size2"
-                    data-color="warna2">
-                    ADD TO CART
-                </button>
-
-            </div>
-
-        </article>
-
-    </div>
-
-    <div class="checkout-wrapper">
-        <button id="checkout-btn" class="btn-primary">
-            CHECKOUT CART
-        </button>
-    </div>
-
-</section>
-
-    <section id="about" class="about">
-        <h2>MANIFESTO</h2>
-        <p>
-            Maturedzinthought is a streetwear brand that upholds creativity, street art, community, collective.
-        </p>
     </section>
 
-    <footer>
-        <div class="footer-content">
-            <img src="images/logo.png" alt="Maturedzinthought" style="height: 30px; margin-bottom: 10px; filter: invert(1);">
-            <p>© 2025 ALL RIGHTS RESERVED.</p>
+
+    <!-- SHOP SECTION -->
+
+    <section id="shop" class="shop">
+
+        <div class="section-header">
+
+            <h2>DROP 001</h2>
+
         </div>
+
+
+        <div class="produk-grid">
+
+
+            <!-- PRODUCT 1 : BLACK T-SHIRT -->
+
+            <article class="card">
+
+                <div class="card-img-wrapper">
+
+                    <img
+                        src="images/New art Black.jpeg"
+                        alt="Black Graphic T-Shirt"
+                        loading="lazy">
+
+                </div>
+
+                <div class="card-info">
+
+                    <h3>BLACK T-SHIRT</h3>
+
+                    <p class="price">IDR 200.000</p>
+
+                    <div class="selectors">
+
+                        <select id="size1" aria-label="Black T-Shirt size">
+
+                            <option value="" disabled selected>SIZE</option>
+
+                            <option>S</option>
+
+                            <option>M</option>
+
+                            <option>L</option>
+
+                            <option>XL</option>
+
+                        </select>
+
+                        <select id="warna1" aria-label="Black T-Shirt color">
+
+                            <option value="" disabled selected>COLOR</option>
+
+                            <option>BLACK</option>
+
+                        </select>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        class="add-to-cart-btn"
+                        data-product="BLACK T-SHIRT"
+                        data-size="size1"
+                        data-color="warna1"
+                        data-price="200000">
+
+                        ADD TO CART
+
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 2 : WHITE T-SHIRT -->
+
+            <article class="card">
+
+                <div class="card-img-wrapper">
+
+                    <img
+                        src="images/New Art White.jpeg"
+                        alt="White Graphic T-Shirt"
+                        loading="lazy">
+
+                </div>
+
+                <div class="card-info">
+
+                    <h3>WHITE T-SHIRT</h3>
+
+                    <p class="price">IDR 200.000</p>
+
+                    <div class="selectors">
+
+                        <select id="size2" aria-label="White T-Shirt size">
+
+                            <option value="" disabled selected>SIZE</option>
+
+                            <option>S</option>
+
+                            <option>M</option>
+
+                            <option>L</option>
+
+                            <option>XL</option>
+
+                        </select>
+
+                        <select id="warna2" aria-label="White T-Shirt color">
+
+                            <option value="" disabled selected>COLOR</option>
+
+                            <option>WHITE</option>
+
+                        </select>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        class="add-to-cart-btn"
+                        data-product="WHITE T-SHIRT"
+                        data-size="size2"
+                        data-color="warna2"
+                        data-price="200000">
+
+                        ADD TO CART
+
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 3 : BLACK SHIRT -->
+
+            <article class="card">
+
+                <div class="card-img-wrapper">
+
+                    <img
+                        src="images/New Art Black Shirt.jpeg"
+                        alt="Black Long Sleeve Shirt"
+                        loading="lazy">
+
+                </div>
+
+                <div class="card-info">
+
+                    <h3>BLACK SHIRT</h3>
+
+                    <p class="price">IDR 300.000</p>
+
+                    <div class="selectors">
+
+                        <select id="size3" aria-label="Black Shirt size">
+
+                            <option value="" disabled selected>SIZE</option>
+
+                            <option>S</option>
+
+                            <option>M</option>
+
+                            <option>L</option>
+
+                            <option>XL</option>
+
+                        </select>
+
+                        <select id="warna3" aria-label="Black Shirt color">
+
+                            <option value="" disabled selected>COLOR</option>
+
+                            <option>BLACK</option>
+
+                        </select>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        class="add-to-cart-btn"
+                        data-product="BLACK SHIRT"
+                        data-size="size3"
+                        data-color="warna3"
+                        data-price="300000">
+
+                        ADD TO CART
+
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 4 : WHITE BAGGY PANTS -->
+
+            <article class="card">
+
+                <div class="card-img-wrapper">
+
+                    <img
+                        src="images/New Art White Pants.jpeg"
+                        alt="White Baggy Pants"
+                        loading="lazy">
+
+                </div>
+
+                <div class="card-info">
+
+                    <h3>WHITE BAGGY PANTS</h3>
+
+                    <p class="price">IDR 350.000</p>
+
+                    <div class="selectors">
+
+                        <select id="size4" aria-label="White Baggy Pants size">
+
+                            <option value="" disabled selected>SIZE</option>
+
+                            <option>30</option>
+
+                            <option>32</option>
+
+                            <option>34</option>
+
+                            <option>36</option>
+
+                        </select>
+
+                        <select id="warna4" aria-label="White Baggy Pants color">
+
+                            <option value="" disabled selected>COLOR</option>
+
+                            <option>WHITE</option>
+
+                        </select>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        class="add-to-cart-btn"
+                        data-product="WHITE BAGGY PANTS"
+                        data-size="size4"
+                        data-color="warna4"
+                        data-price="350000">
+
+                        ADD TO CART
+
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 5 : BLACK CAP -->
+
+            <article class="card">
+
+                <div class="card-img-wrapper">
+
+                    <img
+                        src="images/Topi Six.jpeg"
+                        alt="Black Maturedzinthought Cap"
+                        loading="lazy">
+
+                </div>
+
+                <div class="card-info">
+
+                    <h3>BLACK CAP</h3>
+
+                    <p class="price">IDR 170.000</p>
+
+                    <div class="selectors">
+
+                        <select id="size5" aria-label="Black Cap size">
+
+                            <option value="" disabled selected>SIZE</option>
+
+                            <option>S</option>
+
+                            <option>M</option>
+
+                            <option>L</option>
+
+                            <option>XL</option>
+
+                        </select>
+
+                        <select id="warna5" aria-label="Black Cap color">
+
+                            <option value="" disabled selected>COLOR</option>
+
+                            <option>BLACK</option>
+
+                        </select>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        class="add-to-cart-btn"
+                        data-product="BLACK CAP"
+                        data-size="size5"
+                        data-color="warna5"
+                        data-price="170000">
+
+                        ADD TO CART
+
+                    </button>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+        <!-- END PRODUCT GRID -->
+
+
+        <!-- CHECKOUT BUTTON -->
+
+        <div class="checkout-wrapper">
+
+            <button
+                id="checkout-btn"
+                class="btn-primary"
+                type="button">
+
+                CHECKOUT CART
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section id="about" class="about">
+
+        <h2>MANIFESTO</h2>
+
+        <p>
+
+            Maturedzinthought is a streetwear brand that embraces
+            creativity, street art, community, and collective expression.
+
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <img
+                src="images/logo.png"
+                alt="Maturedzinthought"
+                style="height: 30px; margin-bottom: 10px; filter: invert(1);">
+
+            <p>© 2025 MATUREDZINTHOUGHT. ALL RIGHTS RESERVED.</p>
+
+        </div>
+
     </footer>
 
+
+    <!-- JAVASCRIPT -->
+
     <script src="script.js"></script>
+
 </body>
+
 </html>
